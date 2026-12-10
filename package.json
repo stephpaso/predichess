@@ -23,7 +23,7 @@
     "qs": "^6.16.0",
     "shell-quote": "^1.12.0",
     "source-map-js": "^1.2.2",
-    "ws": "^8.22.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "concurrently": "^9.2.1"
